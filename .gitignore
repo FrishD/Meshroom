@@ -1,63 +1,11 @@
-# temporary files
-*~
-# vim
-.*.swp
-# emacs
-*.flc
-\#*\#
-.\#*
-# xemacs
-# MacOS
-.DS_Store
-# Windows
-Thumbs.db
-# vscode
-.vscode
-
-# python
+# Python
 *.pyc
-*.pyo
-__pycache__
+__pycache__/
+*.db
+*.log
 
-# backup files
-*.json
-!*Config.json
+# Node
+frontend/node_modules/
 
-# datas or personal files
-/data
-/scripts
-/build
-/dist
-/dl
-
-# virtual environment
-/venv
-
-# tests
-/.tests
-/.pytest_cache
-
-# IDEs folders
-*.qmlproject*
-/nbproject
-.idea
-.cache
-.nfs*
-
-*.qmlc
-*.jsc
-
-# QtCreator project files
-*.cflags
-*.cxxflags
-*.creator*
-*.files
-*.includes
-
-*.dll
-
-*.lib
-
-install/qml/AliceVision/qmldir
-
-run.bat
+# Uploads
+uploads/
